@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-class program733
+class packer733
 {
     public static void main(String[] args) throws Exception
     {
